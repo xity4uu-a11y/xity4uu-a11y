@@ -57,7 +57,7 @@ Every flagship repository below is engineered with real cryptographic guarantees
 
 | Project | Engineering Summary | Stack |
 | --- | --- | --- |
-| **[localpdf](https://github.com/xity4uu-a11y/localpdf)** ([Live App](https://xity4uu-a11y.github.io/localpdf/)) | 100% browser-local PDF studio with automatic font matching, local WASM OCR for scanned PDFs, HD print enhancement, Clean PDF vector creator, editable stamps & signatures, and zero uploads | TypeScript · React 19 · PDF.js · `pdf-lib` · WASM |
+| **[localpdf](https://github.com/xity4uu-a11y/localpdf)** ([Live App](https://xity4uu-a11y.github.io/localpdf/)) | All-in-one 100% browser-local PDF & Invoice Studio: automatic font-matched text editing, local WASM OCR for scans, HD print enhancement, custom Clean PDF creator, multi-currency GST/VAT Invoice & Quotation generator, Images-to-PDF, and editable stamps & signatures — zero uploads | TypeScript · React 19 · PDF.js · `pdf-lib` · WASM |
 
 ---
 
